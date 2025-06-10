@@ -1,0 +1,11 @@
+It's a game about big plants and the ways they interconnect!
+
+When the player first beholds the big plants, they're hit first by marvel at how big and varied they are, and then by wonder at how much they work together.
+
+The player can tell the plants are working together by visual interaction and audio cues, and eventually by the patterns of the denizens of the city.
+- for example, the player might notice a very large vine arcing towards them, wrapping around a very large fruit near them, and lifting it far away
+- - implicit in this: plants in this game are acting on their own imperatives, which follow a higher level of organization
+- - - plants are doing things for reasons that benefit their greater community
+- - some plants are vines and some plants are fruit-bearing
+
+The player is tiny and can move fast in "fun" ways through the plant world
