@@ -8,4 +8,4 @@ The player can tell the plants are working together by visual interaction and au
 - - - plants are doing things for reasons that benefit their greater community
 - - some plants are vines and some plants are fruit-bearing
 
-The player is tiny and can move fast in "fun" ways through the plant world
+The player is tiny and can move fast in "fun" ways through a world of colossal plants
