@@ -9,3 +9,5 @@ The player can tell the plants are working together by visual interaction and au
 - - some plants are vines and some plants are fruit-bearing
 
 The player is tiny and can move fast in "fun" ways through a world of colossal plants
+
+When the player first opens the game, what is it like?
