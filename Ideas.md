@@ -33,4 +33,19 @@ When the player first opens the game, what is it like?
 - Open
 - Fall
 - Mulch
+- Shelter
+- Shine
+- Heal
+- Beat
+- Fortify
+- Absorb
+- Make seeds
+- Fruit hold seeds / things
+- Grow thorns
+- Spore
+- Transport
+- Store
+- Hydrate
+- Nourish
+- Cling
 - 
