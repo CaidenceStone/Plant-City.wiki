@@ -48,4 +48,14 @@ When the player first opens the game, what is it like?
 - Hydrate
 - Nourish
 - Cling
-- 
+
+# Solfege Superstar Q&A Wonder Time November 17th Go Go Go!! Bep!
+
+- How large do you think this prototype room should be?
+  - A: 5,000. ... Maybe 10,000.
+
+- If you watched the plants for ten minutes, how radically different would you expect their arrangement to be from when you started watching?
+  - A: Depends on whether you were looking at the side of a trunk. Suppose the spot you were looking at had space and plants when you started. You'd expect to see less space and more plants when you were done.
+
+- How much of the player's view is likely to be open space towards majestic plants, and how often is it dense in-your-face leaves?
+  - A: If they're on the ground, they won't be able to see very far. But they'll be able to blast off.
