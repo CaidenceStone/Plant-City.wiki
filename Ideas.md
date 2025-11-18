@@ -11,3 +11,26 @@ The player can tell the plants are working together by visual interaction and au
 The player is tiny and can move fast in "fun" ways through a world of colossal plants
 
 When the player first opens the game, what is it like?
+
+
+# Things Plants Can Do
+
+- Grow
+- Flex
+- Bud
+- Flower
+- Fruit
+- Drop Fruit
+- Grow Roots
+- Signal
+- Wilt
+- Be pollinated
+- Be predated
+- Emit sap
+- Drop leaves
+- Grow leaves
+- Close
+- Open
+- Fall
+- Mulch
+- 
